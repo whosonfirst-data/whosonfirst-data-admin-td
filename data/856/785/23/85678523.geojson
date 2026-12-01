@@ -434,7 +434,7 @@
         "iso:code":"TD-SI",
         "iso:id":"TD-SI",
         "unlc:id":"TD-SI",
-        "wd:id":"Q359465"
+        "wd:id":"Q1149611"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"TD",
@@ -458,7 +458,7 @@
         "fra",
         "ara"
     ],
-    "wof:lastmodified":1695884363,
+    "wof:lastmodified":1796136281,
     "wof:name":"Sila",
     "wof:parent_id":85632325,
     "wof:placetype":"region",

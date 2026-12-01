@@ -343,7 +343,7 @@
         "iso:code":"TD-MC",
         "iso:id":"TD-MC",
         "unlc:id":"TD-MC",
-        "wd:id":"Q6927631"
+        "wd:id":"Q177799"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"TD",
@@ -367,7 +367,7 @@
         "fra",
         "ara"
     ],
-    "wof:lastmodified":1695884882,
+    "wof:lastmodified":1796136281,
     "wof:name":"Moyen-Chari",
     "wof:parent_id":85632325,
     "wof:placetype":"region",
